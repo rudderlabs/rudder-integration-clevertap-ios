@@ -1,13 +1,11 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 1.4.1). New releases ship via Swift Package Manager only.
 
 clevertap_sdk_version = '~> 7.1.1'
 rudder_sdk_version = '~> 1.31'
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-CleverTap'
-  s.version          = package['version']
+  s.version          = '1.4.1'
   s.summary          = 'Privacy and Security focused Segment-alternative. CleverTap Native SDK integration support.'
 
   s.description      = <<-DESC
